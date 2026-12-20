@@ -1,0 +1,38 @@
+Web-Back-End-Dev-main/
+│
+├── index.js
+├── package.json
+├── package-lock.json
+├── README.md
+│
+├── server/
+│   └── server.js
+│
+├── routes/
+│   ├── authRoutes.js
+│   ├── programRoutes.js
+│   ├── reportRoutes.js
+│   ├── researcherRoutes.js
+│   └── seed.js
+│
+├── models/
+│   ├── User.js
+│   ├── Program.js
+│   └── Report.js
+│
+├── controllers/
+│   ├── authController.js
+│   ├── programController.js
+│   ├── reportController.js
+│   └── researcherController.js
+│
+├── middleware/
+│   ├── auth.js
+│   └── errorHandler.js
+│
+├── utils/
+│   └── asyncHandler.js
+│
+└── postman/
+    └── globals/
+        └── workspace.globals.yaml
